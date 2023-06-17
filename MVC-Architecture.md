@@ -20,3 +20,28 @@ The above logic is distributed into three MVC components.  The view contains pre
 ![MVC2](https://github.com/sunilos/project4/assets/15119628/5eb70617-fe73-42bb-89d6-cb6a18d60b5f)
 
 Figure: MVC Architecture
+
+## The Model
+Model contains persistent data and the business methods to perform business operations on this data and store the data into database. Ideally one Model represents one RDBMS table. One instance of a Model represents one record of a Table.  Model contains business logics, data access logics, integration logics to perform business operations and manipulate database.
+
+## The View
+View components are responsible to render the graphical user interface.  User can enter input data using UI input forms or can see application data as different reports.
+
+View contains presentation logics and display data from Model object. If Model data will be changed view will be changed. 
+
+View gets its data from Controller to display at user interface as Model object.
+
+View submits its data to its Controller on a user action. A user action is a button click or a menu item selection from the user interface.
+
+Ideally one View has one Controller.  When a large data record is to be displayed in groups at UI then multiple Views will have single Controller.
+
+Web applications implement View by JSPs, Desktop applications implement View by Swing/AWT Frame classes.
+
+## The Controller
+Controllers contain navigation logics and are responsible to perform business operation submitted by View with the help of Model.
+ 
+Navigation logics are used to determine next View to be displayed after successful or unsuccessful execution of business operation.
+
+The View submits data to the Controller when user clicks on a button or clicks on a menu item from UI.  Controller populates submitted data into Model and calls a business method to perform business operation. After performing business operation Controller forward control to the next View. 
+
+Web applications implement Controller using Servlets. Desktop applications implement Controller using listener classes.
