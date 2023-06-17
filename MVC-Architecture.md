@@ -13,3 +13,7 @@ Application logic can be categorized into five categories
 1. **Integration Logics:** This is the set of control statements that integrate an application with other applications or servers.  For example, SMS server, FTP server, and Email server integration code is part of these logics.
 
 The above logic is distributed into three MVC components.  The view contains presentation logic, Controller has navigation logic, and the Model has the rest of the logic.
+
+![MVC1](https://github.com/sunilos/project4/assets/15119628/4362b37f-b6c7-4537-8789-093c8899482c)
+
+![MVC2](https://github.com/sunilos/project4/assets/15119628/5eb70617-fe73-42bb-89d6-cb6a18d60b5f)
