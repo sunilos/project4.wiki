@@ -13,3 +13,7 @@ The objective of the "Online Result System" software application is to provide a
 * **Login and Password Management**: The software will provide a secure login mechanism, allowing authorized users to access the system. It will also incorporate features like password change, profile customization, and forgot password functionality for enhanced user experience.
 
 By achieving these objectives, the "Online Result System" software application aims to streamline the result management process, improve administrative efficiency, enhance communication between stakeholders, and provide a user-friendly experience for administrators, faculty, and students. It will contribute to accurate and timely result processing, effective academic management, and overall organizational effectiveness in educational institutions.
+
+## Wireframe 
+[Wireframe doc](https://docs.google.com/presentation/d/1sJyNDQpGZa2i8cE8B2FVZxMuo2r_lkgBgpOiu3qi90c/present?slide=id.p14)
+
