@@ -4,7 +4,7 @@ The Test-case Model refers to a collection of test cases, which are stored as xl
 
 There are three distinct types of test cases:
 
-* **Functional Testing (FT): **This type of testing is carried out manually, using functional test cases. It focuses on verifying the functionality of the application and ensuring that it meets the specified requirements.
+* **Functional Testing (FT):** This type of testing is carried out manually, using functional test cases. It focuses on verifying the functionality of the application and ensuring that it meets the specified requirements.
 
 * **System Integration Testing (SIT):** SIT evaluates the integration of the application with other applications or hardware components. For instance, it examines the application's integration with SMS and Email servers to ensure smooth communication between them.
 
