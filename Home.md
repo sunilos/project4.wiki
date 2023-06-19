@@ -14,6 +14,15 @@ The objective of the "Online Result System" software application is to provide a
 
 By achieving these objectives, the "Online Result System" software application aims to streamline the result management process, improve administrative efficiency, enhance communication between stakeholders, and provide a user-friendly experience for administrators, faculty, and students. It will contribute to accurate and timely result processing, effective academic management, and overall organizational effectiveness in educational institutions.
 
+## Roles
+1. Administrator: The administrator has the right to update application settings and mark sheet data. He has the authority to manage users.
+
+1. Student: Students can register themselves and can view the mark sheet for the given Roll Number. A student has access to update his profile.
+
+1. College/School: Colleges can update their institute details and can get details of mark sheets of their Students.
+
+1. Kiosk: The kiosk can update its details. They get details of multiple mark sheets at a time.
+
 ## Wireframe 
 [Wireframe doc](https://docs.google.com/presentation/d/1sJyNDQpGZa2i8cE8B2FVZxMuo2r_lkgBgpOiu3qi90c/present?slide=id.p14)
 
