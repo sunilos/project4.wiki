@@ -22,20 +22,21 @@ The above logic is distributed into three MVC components.  The view contains pre
 Figure: MVC Architecture
 
 ## The Model
-Model contains persistent data and the business methods to perform business operations on this data and store the data into database. Ideally one Model represents one RDBMS table. One instance of a Model represents one record of a Table.  Model contains business logics, data access logics, integration logics to perform business operations and manipulate database.
+Model contains persistent data and the business methods to perform business operations on this data and store the data in the database. Ideally, one Model represents one RDBMS table. One instance of a Model represents one record of a Table. Model contains business logic, data access logic, and integration logic to perform business operations and manipulate the database.
 
 ## The View
-View components are responsible to render the graphical user interface.  User can enter input data using UI input forms or can see application data as different reports.
 
-View contains presentation logics and display data from Model object. If Model data will be changed view will be changed. 
+View components have the responsibility of rendering the graphical user interface, allowing users to input data through UI input forms and view application data in various reports.
 
-View gets its data from Controller to display at user interface as Model object.
+The View incorporates presentation logic and showcases data obtained from the Model object. If there are any changes in the Model data, the View will reflect those changes accordingly.
 
-View submits its data to its Controller on a user action. A user action is a button click or a menu item selection from the user interface.
+To display the Model object at the user interface, the View retrieves its data from the Controller.
 
-Ideally one View has one Controller.  When a large data record is to be displayed in groups at UI then multiple Views will have single Controller.
+Upon a user action, such as a button click or a menu item selection, the View sends its data to the Controller.
 
-Web applications implement View by JSPs, Desktop applications implement View by Swing/AWT Frame classes.
+Ideally, each View is associated with one Controller. However, in situations where a large data record needs to be displayed in groups on the UI, multiple Views may share a single Controller.
+
+In web applications, the View is implemented through JSPs, while in desktop applications, the View is implemented using Swing/AWT Frame classes.
 
 ## The Controller
 Controllers contain navigation logics and are responsible to perform business operation submitted by View with the help of Model.
