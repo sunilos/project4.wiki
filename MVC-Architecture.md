@@ -22,10 +22,9 @@ The above logic is distributed into three MVC components.  The view contains pre
 Figure: MVC Architecture
 
 ## The Model
-Model contains persistent data and the business methods to perform business operations on this data and store the data in the database. Ideally, one Model represents one RDBMS table. One instance of a Model represents one record of a Table. Model contains business logic, data access logic, and integration logic to perform business operations and manipulate the database.
+The Model consists of persistent data and business methods that facilitate business operations and database storage. Ideally, each Model corresponds to a single RDBMS table, and each instance of a Model represents a record within that table. Within the Model, you will find business logic, data access logic, and integration logic, all working together to execute business operations and manipulate the database.
 
 ## The View
-
 View components have the responsibility of rendering the graphical user interface, allowing users to input data through UI input forms and view application data in various reports.
 
 The View incorporates presentation logic and showcases data obtained from the Model object. If there are any changes in the Model data, the View will reflect those changes accordingly.
@@ -39,10 +38,10 @@ Ideally, each View is associated with one Controller. However, in situations whe
 In web applications, the View is implemented through JSPs, while in desktop applications, the View is implemented using Swing/AWT Frame classes.
 
 ## The Controller
-Controllers contain navigation logics and are responsible to perform business operation submitted by View with the help of Model.
+Controllers contain navigation logic and are responsible to perform business operations submitted by View with the help of Model.
  
-Navigation logics are used to determine next View to be displayed after successful or unsuccessful execution of business operation.
+Navigation logic are used to determine the next View to be displayed after the successful or unsuccessful execution of a business operation.
 
-The View submits data to the Controller when user clicks on a button or clicks on a menu item from UI.  Controller populates submitted data into Model and calls a business method to perform business operation. After performing business operation Controller forward control to the next View. 
+The View submits data to the Controller when user clicks on a button or clicks on a menu item from UI.  Controller populates submitted data into the Model and calls a business method to perform a business operation. After performing business operations Controller forward control to the next View. 
 
 Web applications implement Controller using Servlets. Desktop applications implement Controller using listener classes.
