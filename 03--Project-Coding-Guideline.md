@@ -1,11 +1,12 @@
 # Bean
 1. Beans represent database or domain model.
-1. Ideally, one bean is created for each table.
+1. Ideally, one bean is created for one table.
 1. Each bean will inherit BaseBean class.
+1. Bean must override getKey() (returns primary key ID) and getValue() (return name) methods.  Both methods are used to create a dropdown list which is used for preload data.
 
 # Model
-1. Model performs business and database operations.
-1. Model will log messages using Log4J Logger object.
+1. Model performs business and database CRUD operations.
+1. Model will log messages using the Log4J Logger object.
 1. Model will have findPK() method.
 1. Model will have to find*() methods to find records on unique and composite keys.
 1. Model will use a limit query for pagination.
