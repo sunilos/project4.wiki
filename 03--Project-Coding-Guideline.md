@@ -5,14 +5,17 @@
 1. Bean must override getKey() (returns primary key ID) and getValue() (return name) methods.  Both methods are used to create a dropdown list which is used for preload data.
 
 # Model
-1. Model performs business and database CRUD operations.
+1. Model performs business and database CRUD operations using add(), update(), delete(), findByPK() methods.
 1. Model will log messages using the Log4J Logger object.
-1. Model will have findPK() method.
-1. Model will have to find*() methods to find records on unique and composite keys.
-1. Model will use a limit query for pagination.
-1. Model will open and close the connection from JDBCDataSource.
-1. add() and update() methods will raise DuplicateRecordException exception in case of duplicate record.
-1. Model will accept and return only beans.
+1. Model will have findPK() method. That generates next primary key of the newly adding record. 
+1. Model will have to find*() methods to find records by unique keys or composite keys.
+1. Model will use a limit query for pagination in search() and list() methods.
+1. Model will open and close the database connections using JDBCDataSource object. JDBCDataSource represents data connection pool.
+1. Methods add() and update() will raise DuplicateRecordException exception in case of duplicate records are added or updated.
+1. Model will accept and return data in the form of beans.
+1. Each model class must inherit BaseModel class.
+1. Each model class must override getTable() method that returns table name of the model.
+1. Each model must implement abstract methods of the BaseModel class.
 
 # Controller
 1. It contains navigation logic.
