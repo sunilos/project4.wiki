@@ -1,4 +1,6 @@
-# Project Objective: Online Result System Software Application
+# Title: Online Result System Software Application
+
+# Project Objective: 
 
 The objective of the "Online Result System" software application is to provide a comprehensive and efficient solution for managing and processing academic results in an online environment. The system will encompass various modules, including user management, student management, faculty management, college management, course management, mark sheet management, timetable management, role management, and user management. Additionally, the application will offer essential functionalities such as login, password management, profile management, and password recovery.
 
