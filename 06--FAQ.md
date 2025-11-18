@@ -1,4 +1,4 @@
-**Architecture**
+# **Architecture**
 
 1. Which architecture is used by Project 4?
 1. What is the advantage of MVC architecture?
