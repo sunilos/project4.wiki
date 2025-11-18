@@ -10,15 +10,15 @@
 ***
 # **Utility Classes**
 
-1. What is DataUtility?
-1. What is DataValidator?
-1. What is HTMLUtility?
-1. What is ServletUtility?
-1. What is PropertyReader?
-1. What is EmailMessage?
-1. What is EmailBuilder?
-1. What is EmailUtility?
-1. What is JDBCDataSource?
+1. What is the purpose of the DataUtility class?
+1. What is the use of the DataValidator class?
+1. What functionality is provided by the HTMLUtility class?
+1. Why do we use the ServletUtility class in MVC projects?
+1. What is the role of the PropertyReader class?
+1. What is the EmailMessage class used for?
+1. How does the EmailBuilder class work in the project?
+1. What is the purpose of the EmailUtility class?
+1. What is the use of the JDBCDataSource class in the application?
 
 ## DCP
 1. How do you write[ DCP](https://sites.google.com/d/1cpDroO7RNKXAQ2-tJMpYRR9ifu_wUSvM/p/1FQM1-ZGsIBFoU7u8NkfOx631mkuVh427/edit)?  What are the advantages of DCP?
