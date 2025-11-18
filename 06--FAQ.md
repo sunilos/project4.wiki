@@ -1,11 +1,11 @@
 #Architecture
 
-Which architecture is used by Project 4?
-What is the advantage of MVC architecture?
-What are the responsibilities of the Model, View, and Controller components?
-How many types of logic are there?
-Which logic will you write in different MVC components?
-How many MVC guidelines are there?
+1. Which architecture is used by Project 4?
+1. What is the advantage of MVC architecture?
+1. What are the responsibilities of the Model, View, and Controller components?
+1. How many types of logic are there?
+1. Which logic will you write in different MVC components?
+1. How many MVC guidelines are there?
 
 ***
 # Utility Classes
