@@ -8,7 +8,17 @@
 1. How many MVC guidelines are there?
 
 ***
-# Utility Classes
+# **Utility Classes**
+
+1. What is DataUtility?
+1. What is DataValidator?
+1. What is HTMLUtility?
+1. What is ServletUtility?
+1. What is PropertyReader?
+1. What is EmailMessage?
+1. What is EmailBuilder?
+1. What is EmailUtility?
+1. What is JDBCDataSource?
 
 ## DCP
 1. How do you write[ DCP](https://sites.google.com/d/1cpDroO7RNKXAQ2-tJMpYRR9ifu_wUSvM/p/1FQM1-ZGsIBFoU7u8NkfOx631mkuVh427/edit)?  What are the advantages of DCP?
